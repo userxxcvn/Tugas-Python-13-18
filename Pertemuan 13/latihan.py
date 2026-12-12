@@ -34,3 +34,4 @@ while ada_fakta_baru:
             langkah += 1
 
 print("\nKumpulan Fakta & Kesimpulan Akhir:\n", fakta)
+# Kode ini sudah di pantau ke sekian kalinya
