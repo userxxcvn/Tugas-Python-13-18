@@ -50,3 +50,4 @@ plt.tight_layout()
 plt.savefig("hasil_tebakan_20.png")
 print("Gambar disimpan: hasil_tebakan_20.png")
 plt.show()
+# Output sudah disimpan di file hasil_tebakan_20.png, silakan buka file tersebut untuk melihat hasilnya.
