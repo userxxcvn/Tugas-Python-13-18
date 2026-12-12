@@ -3,7 +3,7 @@ import pandas as pd
 
 # # 1. Inisialisasi Data Lengkap dengan 8 Elemen
 df = pd.DataFrame({
-    'Cabang': ['Jakarta', 'Jakarta', 'Jakarta', 'Surabaya', 'Surabaya', 'Bandung', 'Boyolali', ' '],
+    'Cabang': ['Jakarta', 'Jakarta', 'Jakarta', 'Surabaya', 'Surabaya', 'Bandung', 'Medan', ' '],
     'Kategori': ['Elektronik', 'Elektronik', 'Pakaian', 'Elektronik', 'Pakaian', 'Pakaian', 'Elektronik', 'Pakaian'],
     'Penjualan': [1200, 800, 300, 1500, 400, 600, 900, 250]
 })
